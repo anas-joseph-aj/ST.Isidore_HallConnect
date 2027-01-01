@@ -45,6 +45,9 @@ button { cursor: pointer; }
 .topbar h1 { margin: 3px 0 0; font-size: 24px; }
 .eyebrow { color: var(--muted); font-size: 11px; font-weight: 750; text-transform: uppercase; letter-spacing: .09em; }
 .topbar-actions { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.view-website-link { display: inline-flex; align-items: center; gap: 6px; border-radius: 9px; padding: 10px 12px; background: var(--green-2); color: #fff; text-decoration: none; font-size: 12px; font-weight: 750; white-space: nowrap; }
+.view-website-link:hover { background: var(--green); }
+.view-website-link:focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
 .icon-button { border: 0; background: #fff; color: var(--ink); width: 40px; height: 40px; border-radius: 10px; display: grid; place-items: center; position: relative; }
 .topbar .icon-button { border: 1px solid var(--line); }
 .menu-button { display: none; margin-right: 12px; }
@@ -160,6 +163,7 @@ tr:last-child td { border-bottom: 0; }
   .main-content { margin-left: 0; padding-bottom:70px; }
   .topbar { height:68px; padding:0 14px; }
   .topbar h1 { font-size:20px; }
+  .view-website-link { padding: 9px 10px; font-size: 11px; }
   .menu-button { display:grid; }
   .desktop-avatar { display:none; }
   .view { padding:18px 14px 28px; }
