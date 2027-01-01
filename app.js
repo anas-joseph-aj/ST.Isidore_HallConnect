@@ -484,7 +484,7 @@ function website() {
     ["Maintenance mode","Publish maintenance announcements"],
     ["Contact details","Phone, email and address"]
   ];
-  view.innerHTML=`<div class="setting-grid">${settings.map((s,i)=>`<article class="setting-card"><div class="setting-icon">${["◉","▣","✓","≡","⚠","☎"][i]}</div><h3>${s[0]}</h3><p>${s[1]}</p><button class="secondary-button" data-setting="${s[0]}">Manage</button></article>`).join("")}</div>`;
+  view.innerHTML=`<div class="page-heading"><h2>Public website</h2><a class="view-website-link" href="/customer/" target="_blank" rel="noopener noreferrer">View Website <span aria-hidden="true">↗</span></a></div><div class="setting-grid">${settings.map((s,i)=>`<article class="setting-card"><div class="setting-icon">${["◉","▣","✓","≡","⚠","☎"][i]}</div><h3>${s[0]}</h3><p>${s[1]}</p><button class="secondary-button" data-setting="${s[0]}">Manage</button></article>`).join("")}</div>`;
   document.querySelectorAll("[data-setting]").forEach(b=>b.addEventListener("click",()=>openWebsiteModal(b.dataset.setting)));
 }
 
